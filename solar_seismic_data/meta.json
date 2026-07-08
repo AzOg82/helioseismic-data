@@ -1,0 +1,14 @@
+{
+  "start_date": "2008-01-01",
+  "end_date": "2026-07-05",
+  "min_magnitude": 5.0,
+  "fetched_utc": "2026-07-06T00:13:05.572782",
+  "earthquake_count": 34182,
+  "files": {
+    "flares": "solar/flares.json",
+    "cmes": "solar/cmes.json",
+    "hss": "solar/hss.json",
+    "storms": "solar/storms.json",
+    "earthquakes": "seismic/earthquakes.json"
+  }
+}
